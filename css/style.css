@@ -293,7 +293,9 @@ h2>span{background:var(--heading-gradient);background-clip:text;-webkit-backgrou
 .placement-intro h2{font-size:clamp(38px,4.5vw,72px);line-height:1.2;color:#fff8e9}
 .placement-intro h2>span{background-image:var(--warm)}
 .placement-intro h2 .placement-plus{font-family:var(--bs-body-font-family);font-size:1.2em;font-weight:800;line-height:0;vertical-align:.06em;color:#ffe174;-webkit-text-fill-color:#ffe174}
-.placement-intro p{max-width:960px;margin-top:22px;font-size:clamp(18px,1.4vw,24px);line-height:1.65}
+.placement-intro p{
+  /* max-width:960px; */
+  margin-top:22px;font-size:clamp(18px,1.4vw,24px);line-height:1.65}
 .placement-person{position:absolute;bottom:0;right:-1%;width:36%;height:97%;object-fit:contain;object-position:right bottom;z-index:1}
 .package-grid{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:30px;width:57%;margin-top:44px;z-index:2}
 .package-grid article{background:white;border:1px solid #ffbb27;border-right-color:#ff5461;border-bottom-color:#ff5461;border-radius:32px;min-height:340px;padding:95px 25px 28px}

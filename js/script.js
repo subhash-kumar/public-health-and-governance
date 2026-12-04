@@ -21,11 +21,11 @@
 const facultyProfiles = [
   {
     "id": "manju-koolwal",
-    "name": "Prof. (Dr.) R. K. Saini",
-    "role": "Principal",
-    "qualification": "M.Sc. Nursing, D. Sc.",
-    "specialisation": "Medical Surgical Nursing",
-    "experience": "22 Years",
+    "name": "Prof. Dr. Sanjay Pattanshetty",
+    "role": "Professor and Director",
+    "qualification": "MD Community Medicine and Masters in Public Policy(Foreign Policy)",
+    "specialisation": "Community Medicine and Public Policy(Foreign Policy)",
+    "experience": "20 Years",
     "metrics": [
       { "label": "Publications (Present University)", "value": "12" },
       { "label": "Overall Publications", "value": "18" }

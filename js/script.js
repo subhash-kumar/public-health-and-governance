@@ -32,19 +32,19 @@ const facultyProfiles = [
     ],
     "achievement": "",
     "research": "",
-    "joined": "21.09.2023",
+    "joined": "",
     "appointment": "Permanent",
-    "department": "Nims Nursing College",
-    "portrait": "images/prof-r-k-saini-principal-nur-facu.webp",
+    "department": "NIMS Institute of Public Health and Governance, NIMS University Rajasthan.",
+    "portrait": "images/dr-sanjay-pattanshetty-profile-picture.webp",
     "sourceRow": null,
     "generated": true
   },
   {
     "id": "mp",
-    "name": "Prof. (Dr.) Maharaj Singh",
-    "role": "Vice Principal",
-    "qualification": "M.Sc. Nursing, Ph.D. Nursing",
-    "specialisation": "child Health Nursing",
+    "name": "Dr. Anupama DS",
+    "role": "Associate Professor and Lead – Evidence Synthesis Unit",
+    "qualification": "Ph.D. M.Phil, M.Sc, MBA(On going)",
+    "specialisation": "Evidence Synthesis and Meta Analysis",
     "experience": "20 Years",
     "metrics": [
       { "label": "Publications (Present University)", "value": "54" },
@@ -52,253 +52,253 @@ const facultyProfiles = [
     ],
     "achievement": "",
     "research": "18",
-    "joined": "15.02.2017",
+    "joined": "",
     "appointment": "Permanent",
-    "department": "Nims Nursing College",
-    "portrait": "images/prof-maharaj-singh-vice -principal-nur-facu.webp",
+    "department": "NIMS Institute of Public Health and Governance, NIMS University Rajasthan.",
+    "portrait": "images/dr-anupama-ds.webp",
     "sourceRow": 7,
     "generated": false
   },
   {
     "id": "ramakant-aggarwal",
-    "name": "Dr. Anil kumar Malviya",
-    "role": "Professor",
-    "qualification": "M.Sc. Nursing, Ph.D. Nursing",
-    "specialisation": "Mental Health Nursing",
-    "experience": "20.6 Year",
+    "name": "Mr. Aniruddha Inamdar",
+    "role": "Assistant Professor and Coordinator – Centre for European Studies",
+    "qualification": "MA",
+    "specialisation": "European Studies",
+    "experience": "4 Years",
     "metrics": [
       { "label": "Publications (Present University)", "value": "3" },
       { "label": "Overall Publications", "value": "10" }
     ],
     "achievement": "3",
     "research": "3",
-    "joined": "10.02.2025",
+    "joined": "",
     "appointment": "Permanent",
-    "department": "Nims Nursing College",
-    "portrait": "images/prof-anil-mavliya-nur-facu.webp",
+    "department": "NIMS Institute of Public Health and Governance, NIMS University Rajasthan.",
+    "portrait": "images/mr-aniruddha-lnamdar.webp",
     "sourceRow": 8,
     "generated": false
   },
-  {
-    "id": "dr-anjali-chaudhary",
-    "name": "Dr. Rahul Sharma",
-    "role": "Associate Professor",
-    "qualification": "M.Sc. Nursing, Ph.D. Nursing",
-    "specialisation": "Mental Health Nursing",
-    "experience": "15 Year",
-    "metrics": [
-      { "label": "Publications (Present University)", "value": "1" },
-      { "label": "Overall Publications", "value": "25" }
-    ],
-    "achievement": "",
-    "research": "",
-    "joined": "19.12.2024",
-    "appointment": "Permanent",
-    "department": "Nims Nursing College",
-    "portrait": "images/dr-rahul-sharma-associate-professor-nur-facu.webp",
-    "sourceRow": 31,
-    "generated": false
-  },
-  {
-    "id": "dr-priyanka-gupta",
-    "name": "Dr. Naresh K. Soni",
-    "role": "Associate Professor",
-    "qualification": "M.Sc. Nursing/ PHD",
-    "specialisation": "Child Health Nursing",
-    "experience": "13 Year",
-    "metrics": [
-      { "label": "Publications (Present University)", "value": "" },
-      { "label": "Overall Publications", "value": "" }
-    ],
-    "achievement": "1",
-    "research": "2",
-    "joined": "10-01-2026",
-    "appointment": "Permanent",
-    "department": "Nims Nursing College",
-    "portrait": "images/dr-naresh-kumar-soni.webp",
-    "sourceRow": 5,
-    "generated": false
-  },
-  {
-    "id": "manish-kumar-singh",
-    "name": "Dr. Naveen Nargar",
-    "role": "Associate Professor",
-    "qualification": "M.Sc. Nursing, Ph.D. Nursing",
-    "specialisation": "Medical Surgical Nursing",
-    "experience": "14 Year",
-    "metrics": [
-      { "label": "Publications (Present University)", "value": "5" },
-      { "label": "Overall Publications", "value": "5" }
-    ],
-    "achievement": "5",
-    "research": "5",
-    "joined": "05.12.2024",
-    "appointment": "Permanent",
-    "department": "Nims Nursing College",
-    "portrait": "images/dr-naveen-nagar-associate-professor-nur-facu.webp",
-    "sourceRow": 6,
-    "generated": false
-  },
-  {
-    "id": "akhand-pratap-singh",
-    "name": "Ms. Monika Yadav",
-    "role": "Associate Professor",
-    "qualification": "M.Sc Nursing",
-    "specialisation": "Community Health Nursing",
-    "experience": "11.6 Year",
-    "metrics": [
-      { "label": "Publications (Present University)", "value": "2" },
-      { "label": "Overall Publications", "value": "2" }
-    ],
-    "achievement": "6",
-    "research": "7",
-    "joined": "28.03.2024",
-    "appointment": "Permanent",
-    "department": "Nims Nursing College",
-    "portrait": "images/ms-monika-yadav-associate-professor-nur-facu.webp",
-    "sourceRow": 18,
-    "generated": false
-  },
-  {
-    "id": "ashu-sharma",
-    "name": "Mr. Rupram Sharma",
-    "role": "Assistant Professor",
-    "qualification": "M.Sc. Nursing",
-    "specialisation": "Medical Surgical Nursing",
-    "experience": "12 Year",
-    "metrics": [
-      { "label": "Publications (Present University)", "value": "3" },
-      { "label": "Overall Publications", "value": "3" }
-    ],
-    "achievement": "1",
-    "research": "1",
-    "joined": "24.12.2021",
-    "appointment": "Permanent",
-    "department": "Nims Nursing College",
-    "portrait": "images/rupram-sharma-nur-facu.webp",
-    "sourceRow": 22,
-    "generated": false
-  },
-  {
-    "id": "balaram-yadav",
-    "name": "Mr. Ankit Kumar Jain",
-    "role": "Professor",
-    "qualification": "M.Sc. Nursing",
-    "specialisation": "Medical Surgical Nursing",
-    "experience": "13.1 Year",
-    "metrics": [
-      { "label": "Publications (Present University)", "value": "" },
-      { "label": "Overall Publications", "value": "" }
-    ],
-    "achievement": "",
-    "research": "",
-    "joined": "11-03-2026",
-    "appointment": "Permanent",
-    "department": "Nims Nursing College",
-    "portrait": "images/mr-sunil-sharma-asst-professor-nur-facu.webp.webp",
-    "sourceRow": 23,
-    "generated": false
-  },
-  {
-    "id": "damyanti-kanwar-rathore",
-    "name": "Mr. Sunil Sharma",
-    "role": "Assistant Professor",
-    "qualification": "M.Sc Nursing",
-    "specialisation": "Community Health Nursing",
-    "experience": "9 Year",
-    "metrics": [
-      { "label": "Publications (Present University)", "value": "4" },
-      { "label": "Overall Publications", "value": "4" }
-    ],
-    "achievement": "",
-    "research": "",
-    "joined": "30.11.2021",
-    "appointment": "Permanent",
-    "department": "Nims Nursing College",
-    "portrait": "images/damyanti-kanwar-rathore.webp",
-    "sourceRow": 11,
-    "generated": false
-  },
-  {
-    "id": "vivek-sharma",
-    "name": "Mr. Tarun Mudgal",
-    "role": "Assistant Professor",
-    "qualification": "M.Sc. Nursing",
-    "specialisation": "Medical Surgical Nursing",
-    "experience": "8.4 Year",
-    "metrics": [
-      { "label": "Publications (Present University)", "value": "3" },
-      { "label": "Overall Publications", "value": "4" }
-    ],
-    "achievement": "",
-    "research": "",
-    "joined": "01.09.2023",
-    "appointment": "Permanent",
-    "department": "Nims Nursing College",
-    "portrait": "images/mr-sunil-sharma-asst-professor-nur-facu.webp",
-    "sourceRow": 30,
-    "generated": true
-  },
-  {
-    "id": "garima-chaudhary",
-    "name": "Ms. Rinki Sharma",
-    "role": "Assistant Professor",
-    "qualification": "M.Sc. Nursing",
-    "specialisation": "Obstetrics & Gynecology Nursing",
-    "experience": "7.0 Year",
-    "metrics": [
-      { "label": "Publications (Present University)", "value": "1" },
-      { "label": "Overall Publications", "value": "1" }
-    ],
-    "achievement": "4",
-    "research": "4",
-    "joined": "26.12.2024",
-    "appointment": "Permanent",
-    "department": "Nims Nursing College",
-    "portrait": "images/tarun-mudgal-nur-facu.webp",
-    "sourceRow": 21,
-    "generated": true
-  },
-  {
-    "id": "hasina-rani",
-    "name": "Ms. Anjali Sharma",
-    "role": "Assistant Professor",
-    "qualification": "M.Sc. Nursing",
-    "specialisation": "Obstetrics & Gynecology Nursing",
-    "experience": "2 Year",
-    "metrics": [
-      { "label": "Publications (Present University)", "value": "" },
-      { "label": "Overall Publications", "value": "" }
-    ],
-    "achievement": "3",
-    "research": "2",
-    "joined": "24/08/2026",
-    "appointment": "Permanent",
-    "department": "Nims Nursing College",
-    "portrait": "images/ms-rinki-sharma-assistant-professor-nur-facu.webp",
-    "sourceRow": 26,
-    "generated": true
-  },
-  {
-    "id": "himanshu-raj",
-    "name": "Mr. Sandeep Kalirawqana",
-    "role": "Assistant Professor",
-    "qualification": "M.Sc. Nursing/ PAED",
-    "specialisation": "Child Health Nursing",
-    "experience": "6.5 Year",
-    "metrics": [
-      { "label": "Publications (Present University)", "value": "" },
-      { "label": "Overall Publications", "value": "" }
-    ],
-    "achievement": "5",
-    "research": "1",
-    "joined": "13/08/2026",
-    "appointment": "Permanent",
-    "department": "Nims Nursing College",
-    "portrait": "images/anjali-sharaa-nur-facu.webp",
-    "sourceRow": 19,
-    "generated": true
-  },
+  // {
+  //   "id": "dr-anjali-chaudhary",
+  //   "name": "Dr. Rahul Sharma",
+  //   "role": "Associate Professor",
+  //   "qualification": "M.Sc. Nursing, Ph.D. Nursing",
+  //   "specialisation": "Mental Health Nursing",
+  //   "experience": "15 Year",
+  //   "metrics": [
+  //     { "label": "Publications (Present University)", "value": "1" },
+  //     { "label": "Overall Publications", "value": "25" }
+  //   ],
+  //   "achievement": "",
+  //   "research": "",
+  //   "joined": "19.12.2024",
+  //   "appointment": "Permanent",
+  //   "department": "Nims Nursing College",
+  //   "portrait": "images/dr-rahul-sharma-associate-professor-nur-facu.webp",
+  //   "sourceRow": 31,
+  //   "generated": false
+  // },
+  // {
+  //   "id": "dr-priyanka-gupta",
+  //   "name": "Dr. Naresh K. Soni",
+  //   "role": "Associate Professor",
+  //   "qualification": "M.Sc. Nursing/ PHD",
+  //   "specialisation": "Child Health Nursing",
+  //   "experience": "13 Year",
+  //   "metrics": [
+  //     { "label": "Publications (Present University)", "value": "" },
+  //     { "label": "Overall Publications", "value": "" }
+  //   ],
+  //   "achievement": "1",
+  //   "research": "2",
+  //   "joined": "10-01-2026",
+  //   "appointment": "Permanent",
+  //   "department": "Nims Nursing College",
+  //   "portrait": "images/dr-naresh-kumar-soni.webp",
+  //   "sourceRow": 5,
+  //   "generated": false
+  // },
+  // {
+  //   "id": "manish-kumar-singh",
+  //   "name": "Dr. Naveen Nargar",
+  //   "role": "Associate Professor",
+  //   "qualification": "M.Sc. Nursing, Ph.D. Nursing",
+  //   "specialisation": "Medical Surgical Nursing",
+  //   "experience": "14 Year",
+  //   "metrics": [
+  //     { "label": "Publications (Present University)", "value": "5" },
+  //     { "label": "Overall Publications", "value": "5" }
+  //   ],
+  //   "achievement": "5",
+  //   "research": "5",
+  //   "joined": "05.12.2024",
+  //   "appointment": "Permanent",
+  //   "department": "Nims Nursing College",
+  //   "portrait": "images/dr-naveen-nagar-associate-professor-nur-facu.webp",
+  //   "sourceRow": 6,
+  //   "generated": false
+  // },
+  // {
+  //   "id": "akhand-pratap-singh",
+  //   "name": "Ms. Monika Yadav",
+  //   "role": "Associate Professor",
+  //   "qualification": "M.Sc Nursing",
+  //   "specialisation": "Community Health Nursing",
+  //   "experience": "11.6 Year",
+  //   "metrics": [
+  //     { "label": "Publications (Present University)", "value": "2" },
+  //     { "label": "Overall Publications", "value": "2" }
+  //   ],
+  //   "achievement": "6",
+  //   "research": "7",
+  //   "joined": "28.03.2024",
+  //   "appointment": "Permanent",
+  //   "department": "Nims Nursing College",
+  //   "portrait": "images/ms-monika-yadav-associate-professor-nur-facu.webp",
+  //   "sourceRow": 18,
+  //   "generated": false
+  // },
+  // {
+  //   "id": "ashu-sharma",
+  //   "name": "Mr. Rupram Sharma",
+  //   "role": "Assistant Professor",
+  //   "qualification": "M.Sc. Nursing",
+  //   "specialisation": "Medical Surgical Nursing",
+  //   "experience": "12 Year",
+  //   "metrics": [
+  //     { "label": "Publications (Present University)", "value": "3" },
+  //     { "label": "Overall Publications", "value": "3" }
+  //   ],
+  //   "achievement": "1",
+  //   "research": "1",
+  //   "joined": "24.12.2021",
+  //   "appointment": "Permanent",
+  //   "department": "Nims Nursing College",
+  //   "portrait": "images/rupram-sharma-nur-facu.webp",
+  //   "sourceRow": 22,
+  //   "generated": false
+  // },
+  // {
+  //   "id": "balaram-yadav",
+  //   "name": "Mr. Ankit Kumar Jain",
+  //   "role": "Professor",
+  //   "qualification": "M.Sc. Nursing",
+  //   "specialisation": "Medical Surgical Nursing",
+  //   "experience": "13.1 Year",
+  //   "metrics": [
+  //     { "label": "Publications (Present University)", "value": "" },
+  //     { "label": "Overall Publications", "value": "" }
+  //   ],
+  //   "achievement": "",
+  //   "research": "",
+  //   "joined": "11-03-2026",
+  //   "appointment": "Permanent",
+  //   "department": "Nims Nursing College",
+  //   "portrait": "images/mr-sunil-sharma-asst-professor-nur-facu.webp.webp",
+  //   "sourceRow": 23,
+  //   "generated": false
+  // },
+  // {
+  //   "id": "damyanti-kanwar-rathore",
+  //   "name": "Mr. Sunil Sharma",
+  //   "role": "Assistant Professor",
+  //   "qualification": "M.Sc Nursing",
+  //   "specialisation": "Community Health Nursing",
+  //   "experience": "9 Year",
+  //   "metrics": [
+  //     { "label": "Publications (Present University)", "value": "4" },
+  //     { "label": "Overall Publications", "value": "4" }
+  //   ],
+  //   "achievement": "",
+  //   "research": "",
+  //   "joined": "30.11.2021",
+  //   "appointment": "Permanent",
+  //   "department": "Nims Nursing College",
+  //   "portrait": "images/damyanti-kanwar-rathore.webp",
+  //   "sourceRow": 11,
+  //   "generated": false
+  // },
+  // {
+  //   "id": "vivek-sharma",
+  //   "name": "Mr. Tarun Mudgal",
+  //   "role": "Assistant Professor",
+  //   "qualification": "M.Sc. Nursing",
+  //   "specialisation": "Medical Surgical Nursing",
+  //   "experience": "8.4 Year",
+  //   "metrics": [
+  //     { "label": "Publications (Present University)", "value": "3" },
+  //     { "label": "Overall Publications", "value": "4" }
+  //   ],
+  //   "achievement": "",
+  //   "research": "",
+  //   "joined": "01.09.2023",
+  //   "appointment": "Permanent",
+  //   "department": "Nims Nursing College",
+  //   "portrait": "images/mr-sunil-sharma-asst-professor-nur-facu.webp",
+  //   "sourceRow": 30,
+  //   "generated": true
+  // },
+  // {
+  //   "id": "garima-chaudhary",
+  //   "name": "Ms. Rinki Sharma",
+  //   "role": "Assistant Professor",
+  //   "qualification": "M.Sc. Nursing",
+  //   "specialisation": "Obstetrics & Gynecology Nursing",
+  //   "experience": "7.0 Year",
+  //   "metrics": [
+  //     { "label": "Publications (Present University)", "value": "1" },
+  //     { "label": "Overall Publications", "value": "1" }
+  //   ],
+  //   "achievement": "4",
+  //   "research": "4",
+  //   "joined": "26.12.2024",
+  //   "appointment": "Permanent",
+  //   "department": "Nims Nursing College",
+  //   "portrait": "images/tarun-mudgal-nur-facu.webp",
+  //   "sourceRow": 21,
+  //   "generated": true
+  // },
+  // {
+  //   "id": "hasina-rani",
+  //   "name": "Ms. Anjali Sharma",
+  //   "role": "Assistant Professor",
+  //   "qualification": "M.Sc. Nursing",
+  //   "specialisation": "Obstetrics & Gynecology Nursing",
+  //   "experience": "2 Year",
+  //   "metrics": [
+  //     { "label": "Publications (Present University)", "value": "" },
+  //     { "label": "Overall Publications", "value": "" }
+  //   ],
+  //   "achievement": "3",
+  //   "research": "2",
+  //   "joined": "24/08/2026",
+  //   "appointment": "Permanent",
+  //   "department": "Nims Nursing College",
+  //   "portrait": "images/ms-rinki-sharma-assistant-professor-nur-facu.webp",
+  //   "sourceRow": 26,
+  //   "generated": true
+  // },
+  // {
+  //   "id": "himanshu-raj",
+  //   "name": "Mr. Sandeep Kalirawqana",
+  //   "role": "Assistant Professor",
+  //   "qualification": "M.Sc. Nursing/ PAED",
+  //   "specialisation": "Child Health Nursing",
+  //   "experience": "6.5 Year",
+  //   "metrics": [
+  //     { "label": "Publications (Present University)", "value": "" },
+  //     { "label": "Overall Publications", "value": "" }
+  //   ],
+  //   "achievement": "5",
+  //   "research": "1",
+  //   "joined": "13/08/2026",
+  //   "appointment": "Permanent",
+  //   "department": "Nims Nursing College",
+  //   "portrait": "images/anjali-sharaa-nur-facu.webp",
+  //   "sourceRow": 19,
+  //   "generated": true
+  // },
   // {
   //   "id": "jugnu",
   //   "name": "Mr. Aneesh",
@@ -339,29 +339,42 @@ const facultyProfiles = [
   //   "sourceRow": 16,
   //   "generated": true
   // },
-  {
-    "id": "prachi-kumari",
-    "name": "Mr. Sandeep Sharma",
-    "role": "Assistant Professor",
-    "qualification": "M.Sc. Nursing/ PAED",
-    "specialisation": "Child Health Nursing",
-    "experience": "14.5",
-    "metrics": [
-      { "label": "Publications (Present University)", "value": "" },
-      { "label": "Overall Publications", "value": "" }
-    ],
-    "achievement": "5",
-    "research": "5",
-    "joined": "26/10/2026",
-    "appointment": "Permanent",
-    "department": "Nims Nursing College",
-    "portrait": "images/sandeep-sharma-nur-facu.webp",
-    "sourceRow": 14,
-    "generated": true
-  }
+  // {
+  //   "id": "prachi-kumari",
+  //   "name": "Mr. Sandeep Sharma",
+  //   "role": "Assistant Professor",
+  //   "qualification": "M.Sc. Nursing/ PAED",
+  //   "specialisation": "Child Health Nursing",
+  //   "experience": "14.5",
+  //   "metrics": [
+  //     { "label": "Publications (Present University)", "value": "" },
+  //     { "label": "Overall Publications", "value": "" }
+  //   ],
+  //   "achievement": "5",
+  //   "research": "5",
+  //   "joined": "26/10/2026",
+  //   "appointment": "Permanent",
+  //   "department": "Nims Nursing College",
+  //   "portrait": "images/sandeep-sharma-nur-facu.webp",
+  //   "sourceRow": 14,
+  //   "generated": true
+  // }
 ];
 
-
+(function(){
+  var cards=document.querySelectorAll('#faculty .mentor-person');
+  function fix(c){
+    if(c.hasAttribute('inert')) c.removeAttribute('inert');
+    if(c.getAttribute('aria-hidden')==='true') c.removeAttribute('aria-hidden');
+    if(c.tabIndex===-1) c.tabIndex=0;
+    if(c.dataset.outside==='true') c.dataset.outside='false';
+  }
+  var mo=new MutationObserver(function(l){l.forEach(function(m){fix(m.target)})});
+  cards.forEach(function(c){
+    fix(c);
+    mo.observe(c,{attributes:true,attributeFilter:['inert','aria-hidden','tabindex','data-outside']});
+  });
+})();
 
   // Application Form.
   function initResponsiveApplicationSection() {

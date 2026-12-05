@@ -1249,6 +1249,54 @@ a.scholarship-next-option:focus-visible{outline:3px solid #053555;outline-offset
 }
 
 /* Faculty Interactive */
+
+/*  Faculty: 3 cards css  */
+#faculty .faculty-track.mentor-track{
+  display:flex !important; flex-wrap:nowrap !important;
+  justify-content:center; align-items:flex-start; gap:40px;
+  height:auto !important; perspective:none !important;
+  padding:24px 0 110px !important;   /* caption card ke neeche nikalta hai */
+}
+#faculty .faculty-track.mentor-track .mentor-person{
+  position:relative !important; inset:auto !important;
+  left:auto !important; top:auto !important;
+  transform:none !important; opacity:1 !important;
+  pointer-events:auto !important; visibility:visible !important;
+  flex:1 1 0; min-width:0; width:auto !important; max-width:300px;
+}
+#faculty .mentor-lineup-controls{display:none !important}
+
+/* Tablet */
+@media (max-width:991.98px){
+  #faculty .faculty-track.mentor-track{gap:24px}
+}
+
+/* Mobile: swipe scroll, ek row mein */
+@media (max-width:767.98px){
+  #faculty .faculty-track.mentor-track{
+    justify-content:flex-start; gap:18px;
+    overflow-x:auto !important; overflow-y:hidden !important;
+    scroll-snap-type:x mandatory; -webkit-overflow-scrolling:touch;
+    touch-action:pan-x pan-y !important;
+    scrollbar-width:none;
+    padding:20px 16px 120px !important;
+  }
+  #faculty .faculty-track.mentor-track .mentor-person{
+    flex:0 0 100% !important;
+    max-width:none !important;
+    scroll-snap-align:center;
+    scroll-snap-stop:always;
+  }
+  #faculty .faculty-track.mentor-track::-webkit-scrollbar{display:none}
+  #faculty .faculty-track.mentor-track .mentor-person{
+    flex:0 0 72%; max-width:300px; scroll-snap-align:center;
+  }
+}
+@media (max-width:575.98px){
+  #faculty .faculty-track.mentor-track{padding-bottom:150px !important}
+}
+/* no slider end */
+
 #faculty .mentor-instruction{text-align:center;color:#666;margin:-38px 16px 32px;font-family:var(--bs-body-font-family)}
 #faculty .mentor-track{position:relative;display:block;width:94%;max-width:1530px;height:640px;margin:0 auto;perspective:1500px;overflow:visible}
 #faculty .mentor-person{position:absolute;left:calc(50% - var(--mentor-width,240px)/2);top:0;bottom:auto;width:var(--mentor-width,240px);height:470px;margin:0;padding:0;border:0;border-radius:0;background:none;color:var(--ink);text-align:center;opacity:1;cursor:pointer}

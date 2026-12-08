@@ -2336,9 +2336,10 @@ const facultyProfiles = [
     let frame = null;
     let lastTime = null;
     let modalActive = false;
-    const canMove = row => row.distance > 0 && row.visible && !row.hovered && !row.focused && !row.touching && !row.interacting &&
-      !motionPreference.matches && !document.hidden && !modalActive &&
-      !document.documentElement.classList.contains('motion-paused');
+    const STORY_AUTOPLAY = false; // set to true to bring auto-scroll back
+const canMove = row => STORY_AUTOPLAY && row.distance > 0 && row.visible && !row.hovered && !row.focused && !row.touching && !row.interacting &&
+  !motionPreference.matches && !document.hidden && !modalActive &&
+  !document.documentElement.classList.contains('motion-paused');
     const tick = time => {
       frame = null;
       const elapsed = lastTime === null ? 0 : Math.min((time - lastTime) / 1000, .05);
@@ -2838,3 +2839,288 @@ const facultyProfiles = [
     window.addEventListener('load', schedule);
     update();
   }
+
+
+
+
+document.addEventListener("DOMContentLoaded", function () {
+
+    /* ==========================================
+       1. GET YOUTUBE VIDEO ID
+    ========================================== */
+
+    function getYouTubeId(url) {
+        if (!url) return null;
+
+        try {
+            const videoUrl = new URL(url);
+            const hostname = videoUrl.hostname.replace(/^www\./, "");
+
+            if (hostname === "youtu.be") {
+                return videoUrl.pathname.split("/").filter(Boolean)[0] || null;
+            }
+
+            if (
+                hostname === "youtube.com" ||
+                hostname === "m.youtube.com" ||
+                hostname === "youtube-nocookie.com"
+            ) {
+                if (videoUrl.pathname === "/watch") {
+                    return videoUrl.searchParams.get("v");
+                }
+
+                const match = videoUrl.pathname.match(
+                    /\/(?:embed|shorts|live)\/([^/?]+)/
+                );
+
+                return match ? match[1] : null;
+            }
+
+        } catch (error) {
+            console.error("Invalid YouTube URL:", url);
+        }
+
+        return null;
+    }
+
+
+    /* ==========================================
+       2. THUMBNAIL FALLBACK
+    ========================================== */
+
+    function initStoryThumbnails() {
+
+        document.querySelectorAll("#stories [data-video]").forEach(function (button) {
+
+            const image = button.querySelector("img");
+            const videoId = getYouTubeId(button.dataset.video);
+
+            if (!image || !videoId) return;
+
+            const thumbnails = [
+                button.dataset.poster,
+                `https://i.ytimg.com/vi/${videoId}/maxresdefault.jpg`,
+                `https://i.ytimg.com/vi/${videoId}/hqdefault.jpg`
+            ].filter(Boolean);
+
+            let index = 0;
+
+            image.addEventListener("error", function () {
+
+                if (index < thumbnails.length) {
+                    image.src = thumbnails[index++];
+                }
+
+            });
+
+        });
+
+    }
+
+
+    /* ==========================================
+       3. VIDEO MODAL
+    ========================================== */
+
+    function initVideoDialog() {
+
+        const modalElement = document.getElementById("story-modal");
+        const mediaContainer = document.getElementById("story-media");
+        const titleElement = document.getElementById("story-modal-title");
+        const captionElement = document.getElementById("story-caption");
+
+        if (!modalElement || !mediaContainer || !window.bootstrap) {
+            console.error("Bootstrap or video modal not found.");
+            return;
+        }
+
+        const storyModal = bootstrap.Modal.getOrCreateInstance(modalElement);
+
+        let previousButton = null;
+        let pendingVideo = null;
+
+        // Extract video start time
+        function getStartTime(url) {
+
+            try {
+                const parsedUrl = new URL(url);
+                const time = parsedUrl.searchParams.get("t") ||
+                             parsedUrl.searchParams.get("start");
+
+                if (!time) return 0;
+
+                if (/^\d+$/.test(time)) {
+                    return parseInt(time, 10);
+                }
+
+                const match = time.match(/(?:(\d+)h)?(?:(\d+)m)?(?:(\d+)s)?/);
+
+                if (!match) return 0;
+
+                return (
+                    (parseInt(match[1] || 0, 10) * 3600) +
+                    (parseInt(match[2] || 0, 10) * 60) +
+                    parseInt(match[3] || 0, 10)
+                );
+
+            } catch (error) {
+                return 0;
+            }
+        }
+
+
+        // Create and load iframe
+        function loadVideo(video) {
+
+            if (!video) return;
+
+            mediaContainer.replaceChildren();
+
+            const iframe = document.createElement("iframe");
+
+            iframe.src =
+                "https://www.youtube.com/embed/" +
+                video.id +
+                "?autoplay=1&rel=0&playsinline=1&start=" +
+                video.start;
+
+            iframe.title = video.title;
+            iframe.width = "100%";
+            iframe.height = "100%";
+
+            iframe.setAttribute(
+                "allow",
+                "autoplay; encrypted-media; picture-in-picture; fullscreen; accelerometer; gyroscope"
+            );
+
+            iframe.setAttribute("allowfullscreen", "");
+            iframe.setAttribute("loading", "eager");
+            iframe.setAttribute("referrerpolicy", "strict-origin-when-cross-origin");
+
+            mediaContainer.appendChild(iframe);
+        }
+
+
+        // Load video after modal starts opening
+        modalElement.addEventListener("shown.bs.modal", function () {
+
+            if (pendingVideo) {
+                loadVideo(pendingVideo);
+                pendingVideo = null;
+            }
+
+        });
+
+
+        // Handle video clicks
+        document.addEventListener("click", function (event) {
+
+            const button = event.target.closest(
+                "#stories [data-story][data-video]"
+            );
+
+            if (!button) return;
+
+            const videoUrl = button.dataset.video;
+            const videoId = getYouTubeId(videoUrl);
+
+            if (!videoId) {
+                console.error("YouTube video ID not found:", videoUrl);
+                return;
+            }
+
+            // Open directly on YouTube if requested
+            if (button.dataset.videoTarget === "youtube") {
+
+                window.open(videoUrl, "_blank", "noopener,noreferrer");
+                return;
+            }
+
+            previousButton = button;
+
+            const videoTitle =
+                button.dataset.story || "NIMS University Stories";
+
+            titleElement.textContent = videoTitle;
+            captionElement.textContent = videoTitle;
+
+            pendingVideo = {
+                id: videoId,
+                title: videoTitle,
+                start: getStartTime(videoUrl)
+            };
+
+            storyModal.show();
+
+        });
+
+
+        /* ==========================================
+           4. STOP VIDEO ON MODAL CLOSE
+        ========================================== */
+
+        modalElement.addEventListener("hidden.bs.modal", function () {
+
+            mediaContainer.replaceChildren();
+            pendingVideo = null;
+
+            titleElement.textContent = "NIMS University Stories";
+            captionElement.textContent = "";
+
+            if (previousButton && document.contains(previousButton)) {
+                previousButton.focus();
+            }
+
+            previousButton = null;
+
+        });
+
+    }
+
+/* ==========================================
+   MAIN STORY - INLINE YOUTUBE AUTOPLAY
+========================================== */
+
+
+function initMainStoryAutoplay() {
+    // Skip the carousel's cloned copies; target the real (visible) card
+    const mainStory = document.querySelector(
+        "#stories .main-story[data-yt]:not([data-story-copy])"
+    );
+    if (!mainStory) return;
+
+    const videoId = mainStory.dataset.yt;
+    if (!videoId || mainStory.querySelector(".main-story-video")) return;
+
+    const params = new URLSearchParams({
+        autoplay: "1",
+        mute: "1",          // browsers only allow muted autoplay
+        controls: "0",
+        loop: "1",
+        playlist: videoId,  // required for loop to work
+        playsinline: "1",
+        rel: "0",
+        modestbranding: "1"
+    });
+
+    const iframe = document.createElement("iframe");
+    iframe.className = "main-story-video";
+    iframe.src = `https://www.youtube-nocookie.com/embed/${videoId}?${params}`;
+    iframe.allow = "autoplay; encrypted-media; picture-in-picture";
+    iframe.title = "Featured NIMS video";
+    iframe.tabIndex = -1;                       // the button stays the focus target
+    iframe.setAttribute("aria-hidden", "true");
+
+    mainStory.classList.add("has-inline-video");
+    mainStory.appendChild(iframe);
+}
+
+/* INITIALIZE: the IIFE already handles thumbnails and the modal */
+// initStoryThumbnails();
+// initVideoDialog();
+initMainStoryAutoplay();
+
+
+    
+
+});

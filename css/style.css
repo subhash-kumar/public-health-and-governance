@@ -1075,9 +1075,11 @@ a.scholarship-next-option:focus-visible{outline:3px solid #053555;outline-offset
 .site-footer-brand{position:relative;display:block;width:clamp(160px,13.3vw,215px);margin:0 auto}
 .site-footer-brand img{display:block;width:100%;height:auto}
 .site-footer .site-footer-address{display:flex;align-items:center;justify-content:center;gap:7px;margin:22px 0 26px;font-size:clamp(10px,.8vw,12px);line-height:1.7}
-.site-footer-address svg{width:13px;height:13px;flex:none}
+.site-footer .site-footer-address span{font-size: 18px;}
+.site-footer-address svg{width:20px;height:20px;flex:none}
 .site-footer-copyright{margin-inline:-20px;padding:18px 20px;border-top:1px solid #292929}
 .site-footer .site-footer-copyright small{font-size:clamp(9px,.7vw,11px)}
+.site-footer .site-footer-copyright small{font-size:16px}
 @media (max-width:767px){
   .campus-showcase{min-height:490px;aspect-ratio:auto;border-top-width:7px}
   .campus-showcase-photo{object-position:50% center}
